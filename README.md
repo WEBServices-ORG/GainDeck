@@ -4,13 +4,13 @@
 
 Scan your music, review loudness and peaks, and write ReplayGain tags for more consistent playback in compatible players. A native Mac app powered by [rsgain](https://github.com/complexlogic/rsgain). A WEBServices product.
 
-**GainDeck 1.0.0 for Apple Silicon.** The installer is signed with Developer ID and notarized by Apple.
+**GainDeck 1.0.1 requires Apple Silicon and macOS 26 or later.** The installer is signed with Developer ID and notarized by Apple.
 
 GainDeck uses the **ReplayGain 2.0** loudness-tagging standard.
 
-[Download the Apple Silicon DMG](https://github.com/WEBServices-ORG/gaindeck/releases/download/v1.0.0/GainDeck-1.0.0-arm64.dmg) · [Release notes, checksums and engine sources](https://github.com/WEBServices-ORG/gaindeck/releases/tag/v1.0.0)
+[Download the Apple Silicon DMG](https://github.com/WEBServices-ORG/gaindeck/releases/download/v1.0.1/GainDeck-1.0.1-arm64.dmg) · [Release notes, checksums and engine sources](https://github.com/WEBServices-ORG/gaindeck/releases/tag/v1.0.1)
 
-If you installed the 1.1.1 preview, choose **Check for Updates** to move to the first stable release. In Custom Mode, analyze files before choosing to write or remove ReplayGain tags.
+For older macOS versions, see [GainDeck 1.0.0](https://github.com/WEBServices-ORG/gaindeck/releases/tag/v1.0.0). In Custom Mode, analyze files before choosing to write or remove ReplayGain tags.
 
 [Website](https://webservices-org.github.io/gaindeck/) · [Releases](https://github.com/WEBServices-ORG/gaindeck/releases) · [Report an issue](https://github.com/WEBServices-ORG/gaindeck/issues) · [Privacy](https://webservices-org.github.io/gaindeck/privacy.html)
 

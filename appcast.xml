@@ -1,8 +1,20 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>GainDeck</title>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Wed, 02 Dec 2026 07:23:43 +0200</pubDate>
+            <link>https://webservices-org.github.io/gaindeck/</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/WEBServices-ORG/gaindeck/releases/download/v1.0.1/GainDeck-1.0.1-arm64.dmg" length="3428577" type="application/octet-stream" sparkle:edSignature="WXIiNPVDjOsi9Vot0u/JtUYACjvIq0XS/IRdRbn99m3+aqonNBuLXSJJig9l9e/cpoeY/W3/WDHlGrqAZvuWBA=="/>
+        </item>
         <item>
             <title>1.0.0</title>
             <pubDate>Thu, 19 Nov 2026 22:24:33 +0200</pubDate>
@@ -19,10 +31,11 @@ GainDeck analyzes track and album loudness. In Custom Mode, analyze your files b
 
 Cancelling a scan now shows Cancelled. Engine failures still report their exit code.
 ]]></description>
-            <enclosure url="https://github.com/WEBServices-ORG/gaindeck/releases/download/v1.0.0/GainDeck-1.0.0-arm64.dmg" length="3433328" type="application/octet-stream" sparkle:edSignature="kviOvv/19/22DprgrUq2UasZbmpGP7+u90TBYmiS6cWq5q70TuTgGPRveSO75RH9dLIe+6UoY+H8bA6a9aDUBA=="></enclosure>
+            <enclosure url="https://github.com/WEBServices-ORG/gaindeck/releases/download/v1.0.0/GainDeck-1.0.0-arm64.dmg" length="3433328" type="application/octet-stream" sparkle:edSignature="kviOvv/19/22DprgrUq2UasZbmpGP7+u90TBYmiS6cWq5q70TuTgGPRveSO75RH9dLIe+6UoY+H8bA6a9aDUBA=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: EpaXAA51NCGes7pR1qZoZ50NxA7EEiIkZU4JhZVX3qQug9INIIlWWFCYo1cnGS9/ZU4UEIgSPsMEFIOTSs6EDg==
-length: 1766
+</rss>
+<!-- sparkle-signatures:
+edSignature: ZYCorzBWB+8qB5QQvWyy39zGGajJL/Dw5zDw0VT7IXk/g4MWdKIy4m61QDGLDqckewerxCItg30AOzlgYZ9VCQ==
+length: 2520
 -->
