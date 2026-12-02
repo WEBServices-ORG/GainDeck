@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>GainDeck</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Wed, 02 Dec 2026 08:17:55 +0200</pubDate>
+            <link>https://webservices-org.github.io/gaindeck/</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2.1</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/WEBServices-ORG/gaindeck/releases/download/v1.0.2/GainDeck-1.0.2-arm64.dmg" length="3429072" type="application/octet-stream" sparkle:edSignature="GwE+RH8SdGwhwPcMsPkWNXh0PZL6b9oJDmbXIH4nP4dWoqQ39GF+2VHgg7Df74K+8zCc0tAnOceRqmjQbwrbDg=="/>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Wed, 02 Dec 2026 07:23:43 +0200</pubDate>
             <link>https://webservices-org.github.io/gaindeck/</link>
@@ -36,6 +45,6 @@ Cancelling a scan now shows Cancelled. Engine failures still report their exit c
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ZYCorzBWB+8qB5QQvWyy39zGGajJL/Dw5zDw0VT7IXk/g4MWdKIy4m61QDGLDqckewerxCItg30AOzlgYZ9VCQ==
-length: 2520
+edSignature: EopNwNNNN95l5Y4SfcTgeAhssrMOsct/PvkrmZjdSUG722gFrnSY16ztPHaFe4ieeOZcVQ1HsXPUxaa5CUDSAQ==
+length: 3205
 -->
