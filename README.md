@@ -16,7 +16,7 @@ Earlier macOS versions can use [GainDeck 1.0.1](https://github.com/WEBServices-O
 
 ## Support
 
-- [Support development](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
+- [Sponsor on GitHub](https://github.com/sponsors/WEBServices-ORG) or [support via PayPal](https://www.paypal.com/ncp/payment/VRVYW4BB3CH3L)
 - [Email support](mailto:beacons_mobile_9k@icloud.com)
 - [Report a bug or suggest an improvement](https://github.com/WEBServices-ORG/gaindeck/issues)
 
